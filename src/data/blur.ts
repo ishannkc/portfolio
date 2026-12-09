@@ -9,6 +9,7 @@ export const blurData = {
   certNextjs: "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAgCdASoUAAkAPu1iqk2ppaQiMAgBMB2JYwAAfEEAAP7b8EEWm6i/nYIDdf7NybbxeYbbHbgAAA==",
   certAiAgents: "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADwAgCdASoUAAkAPu1iqU2ppaOiMAgBMB2JYwCdAC0kAAD+3cRPXFg7DTsDuL+RuwMwikXQAAA=",
   certSupabase: "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAgCdASoUAAkAPu1iqU2ppaOiMAgBMB2JYwAAfEEAAP7b8EEXYXRd7GvbIonR56HzvGd3YjvRfAAA",
+  certDevops: "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAgCdASoUAAkAPu1iqU2ppaOiMAgBMB2JQBOgAfugwADXOGMB86J98Xve3jSg6pRb0XPtvwF0EZsAAAA=",
   projectIntervia: "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADQAwCdASoUAA4APu1iqk4ppaQiMAgBMB2JZQAAW384+N/sgyYTB8AA/vKjyfQ3D1wJXOCW3kjWS4te3P72D9kmJenzy5TU1hXTa1wpZnbiNMvua8Z6bJw2IqcVBCszIAA=",
   projectSpv: "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAABQAwCdASoUAAoAPu1iqU2ppaQiMAgBMB2JaQDMHDBl15MEAAD+8EmRhF2XM1DRFywSpsr5gabJcSAA",
   projectSajilo: "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADQAwCdASoUAA0APu1iqU2ppaQiMAgBMB2JZQC/OCHUnyekPD+NUKAA/vK3rNl9+ILdBCBXNtyt7n1X5aUSq8aQicpiClEIVn0kFTSj0jTGmZL+ES43aemwjVDjl38N56GE5RAgou/4k+iZ+KAAAA==",

@@ -73,5 +73,19 @@ export const certifications = {
       },
       href: "/certifications/Intro%20to%20Supabase%20-%20Scrimba.pdf",
     },
+    {
+      title: "Intro to DevOps",
+      issuer: "Scrimba",
+      year: "2026",
+      description:
+        "Covered DevOps fundamentals, including CI/CD pipelines, deployment automation, infrastructure basics, and practices for shipping software reliably.",
+      meta: "5.6 hours · 85 lessons",
+      image: {
+        src: "/images/certifications/intro-to-devops-text.webp",
+        alt: "Scrimba Intro to DevOps certificate for Ishan Kc",
+        blur: blurData.certDevops,
+      },
+      href: "/certifications/Intro%20to%20DevOps%20-%20Scrimba.pdf",
+    },
   ] satisfies Certification[],
 };

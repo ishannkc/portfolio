@@ -3,7 +3,6 @@ import { Hero } from "@/components/Hero";
 import { ImagePrefetch } from "@/components/ImagePrefetch";
 import { About } from "@/components/About";
 import { Projects } from "@/components/Projects";
-import { Research } from "@/components/Research";
 import { Skills } from "@/components/Skills";
 import { Certifications } from "@/components/Certifications";
 import { Contact } from "@/components/Contact";
@@ -91,7 +90,7 @@ export default function Home() {
         <Hero />
         <About />
         <Projects />
-        <Research />
+        {/* Research hidden for now; re-enable when the section is ready. */}
         <Skills />
         <Certifications />
         {/* Gallery hidden for now; re-enable when the section is ready. */}

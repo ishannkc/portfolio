@@ -80,6 +80,12 @@ const tasks = [
     build: (image) => image.resize({ width: 640, withoutEnlargement: true }),
   },
   {
+    key: "certDevops",
+    from: source("certifications", "intro-to-devops-text.png"),
+    to: output("certifications", "intro-to-devops-text.webp"),
+    build: (image) => image.resize({ width: 640, withoutEnlargement: true }),
+  },
+  {
     key: "projectIntervia",
     from: source("intervia.jpeg"),
     to: output("projects", "intervia.webp"),

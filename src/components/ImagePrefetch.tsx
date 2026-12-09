@@ -3,7 +3,6 @@
 import { useEffect } from "react";
 import { certifications } from "@/data/certifications";
 import { projects } from "@/data/projects";
-import { research } from "@/data/research";
 
 /**
  * Warms the browser cache for the stills further down the page after the
@@ -13,7 +12,6 @@ import { research } from "@/data/research";
  */
 const urls = Array.from(
   new Set([
-    research.paperPreview.src,
     "/images/stamp-cropped-224.webp",
     ...certifications.items.map((item) => item.image.src),
     ...projects.items.map((item) => item.image.src),
