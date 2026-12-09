@@ -2,6 +2,7 @@ export type SkillIconName =
   | "gemini"
   | "openai"
   | "openrouter"
+  | "openapi"
   | "c"
   | "cplusplus"
   | "html5"
@@ -16,7 +17,12 @@ export type SkillIconName =
   | "nodemon"
   | "python"
   | "postgresql"
+  | "docker"
+  | "cicd"
+  | "githubactions"
+  | "render"
   | "supabase"
+  | "neon"
   | "git"
   | "github";
 
@@ -49,6 +55,12 @@ export const skills = {
       background: "#1E293B",
       foreground: "#FFFFFF",
       iconColor: "#94A3B8",
+    },
+    {
+      label: "OpenAPI",
+      icon: "openapi",
+      background: "#6BA539",
+      foreground: "#FFFFFF",
     },
     {
       label: "C",
@@ -138,10 +150,40 @@ export const skills = {
       foreground: "#FFFFFF",
     },
     {
+      label: "Docker",
+      icon: "docker",
+      background: "#2496ED",
+      foreground: "#FFFFFF",
+    },
+    {
+      label: "CI/CD",
+      icon: "cicd",
+      background: "#0EA5E9",
+      foreground: "#FFFFFF",
+    },
+    {
+      label: "GitHub Actions",
+      icon: "githubactions",
+      background: "#2088FF",
+      foreground: "#FFFFFF",
+    },
+    {
+      label: "Render",
+      icon: "render",
+      background: "#46E3B7",
+      foreground: "#0B1F1A",
+    },
+    {
       label: "Supabase",
       icon: "supabase",
       background: "#3FCF8E",
       foreground: "#083A2E",
+    },
+    {
+      label: "Neon",
+      icon: "neon",
+      background: "#00E599",
+      foreground: "#0B1F1A",
     },
     {
       label: "Git",
